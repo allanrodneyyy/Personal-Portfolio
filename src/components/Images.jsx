@@ -4,6 +4,7 @@ import studentTaskList from "../assets/screenshots/student-task-list-1.png";
 import reactStudentList from "../assets/screenshots/student-task-react.png";
 import vanta from "../assets/screenshots/vanta-1.png";
 import shop from "../assets/screenshots/jadeys-1.png";
+import image from '../assets/screenshots/image.png';
 import { FaCss3, FaHtml5, FaJava, FaGit, FaReact, FaGithub } from "react-icons/fa";
 import { VscCode } from 'react-icons/vsc';
 import { IoLogoJavascript } from "react-icons/io";
@@ -25,8 +26,8 @@ export function Images({ setProjectNumber }) {
   const images = [{
     id: 0,
     title: 'Stock Management System',
-    path: reactStudentList,
-    subtitle: 'Web Development',
+    path: image,
+    subtitle: 'Full Stack Development',
     videoUrl: 'https://youtu.be/sm0YCi1tnQ8?si=Dl62bquSMPYbeOlo',
     status: 'On going',
     tools: [{
