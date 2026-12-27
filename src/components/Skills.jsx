@@ -1,15 +1,14 @@
 import '../index.css'
-import RotatingText from './Animations/RotatingText';
-import { FiArrowRight } from "react-icons/fi";
-import { BsStack } from "react-icons/bs";
 import { useEffect, useRef, useState } from 'react';
 import { FaDocker, FaGit, FaGitAlt, FaHtml5, FaNode, FaPython, FaFigma, FaGithub, FaNpm, FaJava } from "react-icons/fa";
+import { SiPostgresql } from "react-icons/si";
 import { FaCss3 } from "react-icons/fa";
 import { IoLogoJavascript } from "react-icons/io5";
+import { TbBrandPrisma } from "react-icons/tb";
 import { RiTailwindCssFill } from "react-icons/ri";
+import { SiPostman } from "react-icons/si";
 import { SiVite, SiExpress, SiMongodb } from "react-icons/si";
 import { FaReact } from "react-icons/fa";
-import { GrMysql } from 'react-icons/gr';
 import { VscCode } from 'react-icons/vsc';
 import { DiVisualstudio } from 'react-icons/di';
 import { useTheme } from '../context/ThemeContext';
@@ -86,20 +85,8 @@ export function Skills() {
                 Express.js
               </p>
               <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
-                <FaJava color='#F89820' />
-                Java
-              </p>
-              <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
-                <FaPython color='#306998 ' />
-                Python
-              </p>
-              <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
-                <SiMongodb color='#00ED64' />
-                MongoDB
-              </p>
-              <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
-                <GrMysql color='#00758F' />
-                MySQL
+                <SiPostgresql color='#00758F' />
+                PostgreSQL
               </p>
 
 
@@ -110,8 +97,12 @@ export function Skills() {
             <p className={`text-sm tracking-tighter ${theme === 'dark' ? 'text-neutral-400' : 'text-gray-500'}`}>TOOLS</p>
             <div className='flex gap-2 flex-wrap'>
               <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
-                <FaDocker color='#2496ED ' />
-                Docker
+                <TbBrandPrisma color='#01D7E4' />
+                Prisma
+              </p>
+              <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
+                <SiPostman color='#FF6C37' />
+                Postman
               </p>
               <p className='flex items-center gap-1 text-sm border-dashed border-gray-400 border rounded-md py-1 px-2.5 shadow'>
                 <FaGit color='#E34F26' />

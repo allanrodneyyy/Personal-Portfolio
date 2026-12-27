@@ -52,7 +52,7 @@ export function Subheader() {
             sm:hidden
             block`}
           >
-            Software Engineer
+            Fullstack developer
             that turns ideas into products
           </h1>
         </div>
@@ -62,7 +62,7 @@ export function Subheader() {
           </div>
           <div className=''>
             <p className='hidden sm:flex md:w-sm text-base w-3/4 sm:text-3xl '>
-              Software Engineer that turns ideas into products and passionate about building scalable applications and intuitive user experiences.
+              Fullstack developer that turns ideas into products and passionate about building scalable applications and intuitive user experiences.
             </p>
             <p className='flex sm:hidden md:w-sm text-base w-3/4 sm:text-2xl'>
               and is passionate about building scalable applications and intuitive user experiences.
@@ -101,7 +101,7 @@ export function Subheader() {
             <div className='text-gray-500 justify-items-end'>
               <p className='text-sm md:text-base'>Employment Status:</p>
               <p className='text-sm md:text-base'>Available for work</p>
-              <p className={`text-4xl font-extrabold md:text-6xl lg:text-8xl ${theme === 'dark' ? 'text-white' : 'text-black'}`}>JUL'26</p>
+              <p className={`text-4xl font-extrabold md:text-6xl lg:text-8xl ${theme === 'dark' ? 'text-white' : 'text-black'}`}>DEC'26</p>
             </div>
 
           </section>

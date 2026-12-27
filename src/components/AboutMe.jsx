@@ -17,7 +17,7 @@ export function AboutMe() {
         <p className={`px-5 text-xl sm:text-base md:text-xl lg:text-2xl xl:text-4xl 2xl:text-4xl font-semibold ${theme === 'dark' ? 'text-white' : 'text-black'}`}>ABOUT ME</p>
         <div className='flex gap-10 p-5 sm:w-[80%] md:w-[90%] lg:w-[70%] '>
           <p className={`text-base sm:text-base md:text-xl xl:text-xl 2xl:text-2xl ${theme === 'dark' ? 'text-neutral-300' : 'text-neutral-700'}`}>
-            Entry-level Software Engineer with experience building modern web applications using React, JavaScript, HTML, CSS, and Tailwind CSS. Skilled in developing user-focused front-end solutions while supporting backend systems with Python, FastAPI, SQL, and REST APIs. Experienced in writing clean, maintainable code and collaborating on scalable software solutions. Passionate about learning new technologies and building reliable products.
+            Entry-level full stack developer with experience building modern web applications using React, TailwindCSS, Express js, Prisma and PostgreSQL. Experienced in writing clean, maintainable code and collaborating on scalable software solutions. Passionate about learning new technologies and building reliable products.
           </p>
         </div>
       </div>

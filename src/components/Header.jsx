@@ -5,7 +5,7 @@ import { FaRegFilePdf } from "react-icons/fa6";
 import { GoMoon } from "react-icons/go";
 import { GoSun } from "react-icons/go";
 import SlotWord from "./Animations/SlotWord";
-import cv from '../assets/MANIAGO-CV-2026.pdf'
+import cv from '../assets/MANIAGO-CV-PORT-2026.pdf'
 import { useTheme } from '../context/ThemeContext';
 
 
@@ -31,7 +31,7 @@ export function Header() {
         <section className='flex gap-2'>
 
           <div className={`flex gap-2 sm:gap-5 items-center ${theme === 'dark' ? 'text-neutral-400' : 'text-gray-500'}`}>
-            <a href={cv} download="MANIAGO-CV-2026.pdf">
+            <a href={cv} download="MANIAGO-CV-PORT-2026.pdf">
               <p><FaRegFilePdf /></p>
             </a>
             <a href='https://github.com/allanrodneyyy' target='_blank'><FiGithub /></a>

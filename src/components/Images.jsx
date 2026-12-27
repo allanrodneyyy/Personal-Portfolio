@@ -4,11 +4,14 @@ import studentTaskList from "../assets/screenshots/student-task-list-1.png";
 import reactStudentList from "../assets/screenshots/student-task-react.png";
 import vanta from "../assets/screenshots/vanta-1.png";
 import shop from "../assets/screenshots/jadeys-1.png";
-import { FaCss3, FaHtml5, FaJava, FaGit } from "react-icons/fa";
+import { FaCss3, FaHtml5, FaJava, FaGit, FaReact, FaGithub } from "react-icons/fa";
 import { VscCode } from 'react-icons/vsc';
 import { IoLogoJavascript } from "react-icons/io";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { GrMysql } from "react-icons/gr";
+import { SiExpress, SiPostgresql } from "react-icons/si";
+import { TbBrandPrisma } from "react-icons/tb";
+
 
 
 export function Images({ setProjectNumber }) {
@@ -21,33 +24,26 @@ export function Images({ setProjectNumber }) {
 
   const images = [{
     id: 0,
-    title: 'Student Task List in React.js',
+    title: 'Stock Management System',
     path: reactStudentList,
     subtitle: 'Web Development',
-    videoUrl: 'www.youtube.com/watch?v=FJYt50AA5oo',
+    videoUrl: 'https://youtu.be/sm0YCi1tnQ8?si=Dl62bquSMPYbeOlo',
     status: 'On going',
     tools: [{
-      html: <FaHtml5 color="#E34F26" />,
+      html: <FaReact color="#22D3EE" />,
       css: <RiTailwindCssFill color='#22D3EE' />,
       js: <IoLogoJavascript color='#F7DF1E' />,
       editor: <VscCode color='#0065A9' />,
-      git: <FaGit color='#E34F26' />
-    }]
-  }, {
-    id: 1,
-    title: 'Vanta',
-    path: vanta,
-    subtitle: 'E-Commerce Website',
-    status: 'Paused',
-    tools: [{
-      html: <FaHtml5 color="#E34F26" />,
-      css: <RiTailwindCssFill color='#22D3EE' />,
-      js: <IoLogoJavascript color='#F7DF1E' />
+      github: <FaGithub color='#24292e' />,
+      express: <SiExpress color='#22D3EE' />,
+      prisma: <TbBrandPrisma color='#01D7E4' />,
+      postgres: <SiPostgresql color='#00758F' />
     }]
   }, {
     id: 2,
     title: 'Student Task List',
     path: studentTaskList,
+    link: 'https://student-task-list-woad.vercel.app/html/index.html',
     subtitle: 'Web Development',
     status: 'Finished',
     tools: [{
@@ -107,16 +103,14 @@ export function Images({ setProjectNumber }) {
     <>
       {images.map((image, index) => (
         <div key={image.id} className={`border-dashed border border-gray-400 rounded-md shadow-md tracking-tighter`}>
-          {image.videoUrl ?
-            <a href="https://student-task-list.vercel.app/" target="_blank" className="hover:cursor-pointer" >
-              <img className="object-fill p-5 "
-                data-index={index}
-                src={image.path}
-                ref={(el) => (imgRefs.current[index] = el)}
-              />
-            </a>
-
-            : <div className="" >
+          {image.link ? <a href={image.link} target="_blank" className="hover:cursor-pointer" >
+            <img className="object-fill p-5 "
+              data-index={index}
+              src={image.path}
+              ref={(el) => (imgRefs.current[index] = el)}
+            />
+          </a> :
+            <div>
               <img className="object-fill p-5 "
                 data-index={index}
                 src={image.path}
@@ -131,7 +125,7 @@ export function Images({ setProjectNumber }) {
             <p>{image.status}</p>
           </div>
           <div className="flex items-center justify-between p-2">
-            <a href={`http://${image.videoUrl}`} className={`${image.videoUrl ? "block" : "hidden"} text-sm font-normal`}>Development Video</a>
+            <a href={`${image.videoUrl}`} className={`${image.videoUrl ? "block" : "hidden"} text-sm font-normal`}>Development Video</a>
             {image.tools.map((tool, idx) => (
               <div key={idx} className=" flex gap-1 items-center"
               >
@@ -140,7 +134,10 @@ export function Images({ setProjectNumber }) {
                 <p>{tool.css}</p>
                 <p>{tool.js}</p>
                 <p>{tool.editor}</p>
-                <p>{tool.git}</p>
+                <p>{tool.github}</p>
+                <p>{tool.express}</p>
+                <p>{tool.prisma}</p>
+                <p>{tool.postgres}</p>
               </div>
             ))}
           </div>
